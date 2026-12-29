@@ -1,0 +1,13 @@
+lrsync v1
+meta artist "Ana Vale"
+meta words "11"
+section verse
+l1 000000..001000 "Fold the map"
+section hook
+l2 001000..002000 "Light the lamp (once more)"
+section hook_2
+l3 002000..003000 "Light the lamp"
+voice ana primary "Ana Vale" verse hook hook_2
+voice ben feature "Ben Oduya" l2.1..l2.3 hook_2
+voice cy feature "Cy Erlen" l2.1..l2.3 hook_2
+voice dee vocalist "Dee Iven" hook_2

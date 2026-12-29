@@ -1,0 +1,8 @@
+lrsync v1
+meta artist "Ana Vale"
+meta words "3"
+section hook
+l1 000000..001000 "Count the tiles"
+voice ana primary "Ana Vale" hook
+voice ben feature "Ben Oduya" hook
+voice cy feature "Cy Erlen" hook

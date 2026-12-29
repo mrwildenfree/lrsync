@@ -1,0 +1,4 @@
+lrsync v1
+section verse
+l1 000000..001000 "completion"
+x-a l1.1.1 "p"

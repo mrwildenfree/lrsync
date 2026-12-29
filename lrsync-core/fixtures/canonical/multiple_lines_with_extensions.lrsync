@@ -1,0 +1,9 @@
+lrsync v1
+meta artist "Wildenfree"
+meta title "Verse"
+meta words "4"
+section verse
+l1 000000..004250 "First line"
+l2 004250..008500 "Second line"
+x-wf "expression=gentle;palette=amber"
+x-wf "karaoke-follow"

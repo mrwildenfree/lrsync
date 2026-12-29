@@ -1,0 +1,1 @@
+{"$schema":"https://lrsync.studio/spec/lrsync-v1.schema.json","version":"1","meta":[{"key":"words","value":"1"}],"rows":[{"kind":"section","id":"grid"},{"kind":"line","label":"l1","start":0,"end":2,"text":"A"},{"kind":"tempo","start":0,"bpm":"78.5"}]}

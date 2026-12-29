@@ -1,0 +1,11 @@
+lrsync v1
+meta artist "Ana Vale"
+meta words "9"
+section verse_a
+l1 000000..001000 "Trace a square"
+section chorus
+l2 001000..002000 "Measure each side"
+section verse_b
+l3 002000..003000 "Mark the corners"
+voice ana primary "Ana Vale" verse_a chorus
+voice ben feature "Ben Oduya" chorus verse_b

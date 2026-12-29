@@ -1,0 +1,5 @@
+lrsync v1
+meta title "Expression Out Of Range"
+section verse
+l1 000000..001000 "Line"
+expr l2 @normal +accent

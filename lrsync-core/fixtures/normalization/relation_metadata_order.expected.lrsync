@@ -1,0 +1,7 @@
+lrsync v1
+meta title "Relation Norm"
+meta words "2"
+section verse
+l1 000000..001000 "One"
+l2 001000..002000 "Two"
+rel rhyme hook-a l1 l2

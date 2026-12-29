@@ -1,0 +1,24 @@
+lrsync v1
+meta artist "Duo Kelan"
+meta words "27"
+section intro
+l1 000000..000000 "Open the box"
+l2 000000..000000 "Lift the lid"
+l3 000000..000000 "Check the label"
+section hook_1
+l4 000000..000000 "Count the tiles"
+section verse_z
+l5 000000..000000 "Sort the cards"
+section hook_2
+l6 000000..000000 "Count the tiles"
+section verse_n
+l7 000000..000000 "Stack the trays"
+section hook_3
+l8 000000..000000 "Count the tiles"
+section outro
+l9 000000..000000 "Close the drawer"
+voice duo primary "Duo Kelan" voice ben voice ana
+voice ben feature "Ben Oduya" hook_1 hook_2 hook_3
+voice zee feature "Zee Varo" verse_z
+voice nia feature "Nia Reni" verse_n
+voice ana feature "Ana Vale" outro

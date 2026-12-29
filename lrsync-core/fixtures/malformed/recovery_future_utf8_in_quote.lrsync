@@ -1,0 +1,4 @@
+lrsync v9
+section s
+l1 000000..002000 "hello world"
+cue l1 "oÿk"

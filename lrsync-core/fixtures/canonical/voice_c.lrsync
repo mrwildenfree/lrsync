@@ -1,0 +1,8 @@
+lrsync v1
+meta artist "Ana Vale feat. Ben Oduya"
+meta words "3"
+section verse
+l1 000000..001000 "Fold paper yes"
+sync l1 1:000000..000450 2:000450..001000 3:000700..000900
+expr l1.3 +adlib ~below
+voice ben feature "Ben Oduya" l1.3

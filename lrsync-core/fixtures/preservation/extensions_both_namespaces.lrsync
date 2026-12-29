@@ -1,0 +1,7 @@
+lrsync v1
+meta title "Extension Heartbeat"
+meta words "2"
+section verse
+l1 000000..001250 "Hello extensions"
+x-wildenfree "gradient=ember;intensity=0.70"
+x-wildenfree "karaoke-follow"

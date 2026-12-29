@@ -1,0 +1,7 @@
+lrsync v1
+meta note "Quote: \"yes\"; slash: \\; newline: \n"
+meta title "Escapes"
+meta words "9"
+section verse
+l1 000000..000000 "Line with \"quote\" and \\ slash"
+l2 002003..002003 "Line break: second"

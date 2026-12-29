@@ -1,0 +1,4 @@
+lrsync v3
+# Reader requirement
+meta min-reader "2"
+section INVALID

@@ -1,0 +1,10 @@
+lrsync v1
+meta words "4"
+section grid
+l1 =000000..000500 "A one B"
+l2 000500..000600 "C"
+slices l1.2 "o" "ne"
+tempo 000000 74 4/4
+sync l1 1=000100..000300 2.1=000100..000150 2.2:000150..000200(.04) 3:000300..000300
+sync l2 1=000500..000600
+expr l1.2 +backing(0) +accent +breath +x-test:early ~grid

@@ -1,0 +1,5 @@
+lrsync v1
+meta title "Bad Extension Payload"
+section verse
+l1 000000..001000 "Nope"
+x-wildenfree unquoted

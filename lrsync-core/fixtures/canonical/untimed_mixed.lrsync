@@ -1,0 +1,10 @@
+lrsync v1
+meta words "5"
+section s1
+l1 "ziv"
+l3 =000100..000200 "mep"
+l4 "nuv"
+l7 000200..000300 "rul" .50
+l8 "gaf"
+slices l3.1 "m" "ep"
+sync l3 1.1=000100..000130 1.2:000130..000200

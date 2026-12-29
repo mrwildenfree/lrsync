@@ -1,0 +1,5 @@
+lrsync v1
+meta words "3"
+section verse
+l1 000000..001000 "one two three"
+stage opaque l1 ~novel ~novel(choice) ~depth(.25) ~x-acme:layout(wide) ~x-acme:layout(0)

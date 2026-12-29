@@ -1,0 +1,11 @@
+lrsync v1
+meta title "Relation Heartbeat"
+meta words "6"
+section verse
+l1 000000..001000 "Rhyme one"
+l2 001000..002000 "Middle line"
+l3 002000..003000 "Rhyme two"
+expr l1 @normal +accent
+expr l3 @normal +response
+rel rhyme hook-a l1 l3
+x-wf "renderer=studio;slot=lead"

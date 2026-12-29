@@ -1,0 +1,5 @@
+lrsync v1
+section v
+l1 000000..000001 "a b"
+rel rhyme z l1.1 l1.2
+rel rhyme a l1.1 l1.2

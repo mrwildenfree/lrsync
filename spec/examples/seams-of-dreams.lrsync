@@ -1,0 +1,39 @@
+lrsync v1
+# Canonical worked example — Format Charter r9 (group expr rows are the canonical shape).
+# Stage groups coordinate targets; slice boundaries are declared below.
+meta title "Seams of Dreams"
+meta artist "Mr. Wildenfree®"
+meta language "en"
+meta script "Latn"
+meta agent "human:mrwildenfree choreography"
+meta agent "elevenlabs-fa1 alignment"
+meta aligned-at "2026-07-11"
+meta words "32"
+
+section verse_1
+l1 012400..015100 "It took me all this time to make my mind up" .98
+l2 015980..018740 "Still ain't made my mind in its completion" .96
+l3 019620..022480 "It's an endless seam of dreams & patternings" .97
+l4 023360..026480 "Of different reams & chapters" .95
+
+slices l2.8 "com" "ple" "tion"
+
+tempo 000000 74 4/4
+
+sync l1 1=012400..012600 2:012600..012800 3:012800..013000 4:013000..013200 5:013200..013400 6:013400..013700(.91) 7:013700..013900 8:013900..014100 9:014100..014300 10:014300..014700 11:014700..015100
+sync l2 1:015980..016200 2:016200..016500 3:016500..016800 4:016800..017000 5:017000..017200 6:017200..017400 7:017400..017700 8.1:017700..018000 8.2=018000..018300 8.3:018300..018740
+sync l3 1:019620..020000 2:020000..020240 3:020240..020600 4:020600..020940 5:020940..021200 6:021200..021640 7:021640..021800 8:021800..022480
+sync l4 1:023360..023800 2:023800..024400 3:024400..025100 4:025100..025400 5:025400..026480
+
+expr verse_1 @dense ~anchor(center) ~flow(cascade)
+expr l1 @tension +swell l1.6 +impact(.82) l1.10..l1.11 ~hold(strong)
+expr l2.8 +swell l2.8.2 +stretch
+expr l3.4..l3.6 +stretch
+expr l4.5 +tenuto +fade
+
+rel rhyme seam-dreams-reams l3.4 l3.6 l4.3
+rel rhyme patternings-chapters l3.8 l4.5
+
+stage seam-group l3.4 l3.6 l4.3 ~flow(cascade)
+
+x-wildenfree l2.8 "completion: authored syllable emphasis"

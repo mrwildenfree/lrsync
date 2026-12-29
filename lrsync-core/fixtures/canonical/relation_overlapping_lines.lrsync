@@ -1,0 +1,9 @@
+lrsync v1
+meta title "Overlapping Relations"
+meta words "6"
+section verse
+l1 000000..001000 "First rhyme"
+l2 001000..002000 "Shared hinge"
+l3 002000..003000 "Second rhyme"
+rel rhyme verse-a l1 l2
+rel rhyme verse-b l2 l3

@@ -1,0 +1,11 @@
+lrsync v1
+meta words "6"
+section verse
+l1 =000100..001000 "one two three"
+l2 001200..002000 "café au élan" .91
+l10 002000..003000 "last"
+slices l2.2 "é" "lan"
+tempo 000000 74 4/4
+sync l1 1=000100..000200 3:000500..001000
+sync l10 1:002000..003000
+expr l2.2 +backing

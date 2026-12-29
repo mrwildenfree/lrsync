@@ -1,0 +1,9 @@
+lrsync v1
+meta title "Expression Heartbeat"
+meta words "4"
+section verse
+l1 000000..001250 "Hello expression"
+l2 001250..002000 "Second line"
+expr l1 @normal +accent +swell
+expr l2 @impact
+x-wf "renderer=studio;slot=lead"

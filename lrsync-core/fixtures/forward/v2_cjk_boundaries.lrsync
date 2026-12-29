@@ -1,0 +1,6 @@
+lrsync v2
+section verse
+l1 000000..001000 "霧鈴搖"
+sync l1 1:000000..000300 2:000300..001000
+# fixture-wordmarks is a placeholder keyword for a future declaration.
+fixture-wordmarks l1 "0 1 3"

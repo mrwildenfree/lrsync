@@ -1,0 +1,6 @@
+lrsync v1
+meta title "Duplicate Expression Line"
+section verse
+l1 000000..001000 "Line"
+expr l1 @normal +accent
+expr l1 @impact

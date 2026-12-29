@@ -1,0 +1,8 @@
+lrsync v1
+meta words "2"
+section verse
+l1 000000..001000 "Bend wire"
+voice ana primary "Ana Vale" l1 ~justify(left)
+voice ben feature "Ben Oduya" l1 ~justify(left)
+expr l1 ~justify(center)
+group-order voice ana

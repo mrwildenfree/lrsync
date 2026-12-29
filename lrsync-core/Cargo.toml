@@ -1,0 +1,32 @@
+[package]
+name = "lrsync-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[features]
+# Omit the embedded test-corpus report from distributable WebAssembly.
+parser-only = []
+
+[dependencies]
+
+[dev-dependencies]
+boon = "0.6.1"
+serde_json = "1"
+
+[lib]
+name = "lrsync_core"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "lrsync"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

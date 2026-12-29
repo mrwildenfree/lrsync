@@ -1,0 +1,6 @@
+lrsync v1
+meta words "3"
+section verse
+l1 000000..001000 "one two three"
+sync l1 2:000000..000100 1:000000..000100
+expr l1.2 +adlib

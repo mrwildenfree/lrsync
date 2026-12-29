@@ -1,0 +1,6 @@
+lrsync v1
+section verse
+l1 000000..001000 "one two three"
+sync l1 1:000200..000700 2:000000..000300
+expr verse +backing
+expr l1.2 +adlib

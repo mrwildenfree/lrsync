@@ -1,0 +1,6 @@
+lrsync v1
+section verse
+l1 000000..001000 "one two"
+expr l1.2 +fade
+expr l1 @normal
+expr l1.1 +accent

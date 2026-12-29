@@ -1,0 +1,9 @@
+lrsync v1
+meta artist "Ana Vale"
+meta agent "human:nora-tarin choreography"
+meta words "4"
+section verse
+l1 000000..001000 "Open folders"
+l2 001000..002000 "Count pages"
+voice ana primary "Ana Vale" l2
+voice ben feature "Ben Oduya" l1

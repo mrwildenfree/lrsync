@@ -1,0 +1,7 @@
+lrsync v1
+meta album_title "Snake key"
+meta release-1 "Dash key"
+meta title "Metadata Key Variants"
+meta words "4"
+section verse
+l1 000000..001000 "Metadata keys stay sorted"

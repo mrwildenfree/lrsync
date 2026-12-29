@@ -1,0 +1,18 @@
+lrsync v1
+meta artist "Ana Vale"
+meta words "14"
+section roll
+l1 000000..001000 "Place markers"
+l2 001000..002000 "Open drawers"
+l3 002000..003000 "Stack boxes"
+l4 003000..004000 "Label folders"
+l5 004000..005000 "Check shelves"
+l6 005000..006000 "Sort cards"
+l7 006000..007000 "Close lids"
+voice ana primary "Ana Vale" l1
+voice ben feature "Ben Oduya" l2
+voice cy feature "Cy Erlen" l3
+voice dee feature "Dee Iven" l4
+voice eli feature "Eli Miro" l5
+voice flo feature "Flo Neris" l6
+voice gia feature "Gia Selu" l7

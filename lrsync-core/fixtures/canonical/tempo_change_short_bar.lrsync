@@ -1,0 +1,7 @@
+lrsync v1
+meta words "2"
+section verse
+l1 001713..001726 "A B"
+tempo 000000 120 4/4
+tempo 001700 40 4/4
+sync l1 1:001713..001725 2:001725..001726

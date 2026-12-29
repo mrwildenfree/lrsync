@@ -1,0 +1,4 @@
+lrsync v1
+section verse
+l1 000000..001000 "forever"
+rel rhyme r l1.1.01 l1

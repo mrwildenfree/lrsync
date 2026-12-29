@@ -1,0 +1,7 @@
+lrsync v1
+meta words "2"
+section verse
+l1 000000..001000 "forever dream"
+slices l1.1 "for" "ev" "er"
+slices l1.2 "dr" "eam"
+expr l1.1.0 +stretch

@@ -1,0 +1,5 @@
+lrsync v1
+meta words "2"
+section verse
+l1 000000..001000 "one two"
+sync l1 1:000000..000500 2:000500..001000

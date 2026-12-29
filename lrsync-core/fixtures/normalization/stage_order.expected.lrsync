@@ -1,0 +1,9 @@
+lrsync v1
+meta words "3"
+section verse
+l1 000000..001000 "one two three"
+stage sec verse
+stage a l1
+stage zed l1
+stage z l1.2
+stage end l1.3

@@ -1,0 +1,7 @@
+# One Rust version for this computer, GitHub checks and every agent.
+# To raise it: change `channel` here and `rust-version` in Cargo.toml, then run the checks.
+[toolchain]
+channel = "1.100.1"
+profile = "minimal"
+components = ["clippy", "rustfmt"]
+targets = ["wasm32-unknown-unknown"]

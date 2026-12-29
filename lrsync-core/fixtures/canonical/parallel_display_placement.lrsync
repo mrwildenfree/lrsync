@@ -1,0 +1,6 @@
+lrsync v1
+meta words "4"
+section verse
+l1 000000..001000 "lead beside below inline"
+sync l1 1:000000..001000 2:000000..000300 3:000300..000600 4:000600..001000
+expr l1.2 +backing ~beside l1.3 +backing ~below l1.4 +adlib ~inline

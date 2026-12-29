@@ -1,0 +1,9 @@
+lrsync v2
+meta title "Mottle"
+facet shade # metadata slot
+meta agent "Lio"
+meta words "4"
+section verse
+l1 000000..001000 "Mottle glimmers"
+shade mist # body slot
+l2 001000..002000 "Rills shimmer"

@@ -1,0 +1,12 @@
+lrsync v1
+meta artist "Ana Vale"
+meta words "6"
+section verse
+l1 000000..001000 "Turn the dial"
+l2 001000..002000 "Set the tray"
+expr verse ~justify(center)
+expr l2 ~justify(left)
+voice ana primary "Ana Vale" l1.1..l1.2 ~justify(left)
+voice ben feature "Ben Oduya" l1.3..l2.3 ~justify(right)
+stage focus l2 ~justify(center)
+group-order section verse stage focus voice ben

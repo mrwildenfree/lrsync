@@ -1,0 +1,5 @@
+lrsync v1
+meta title "Expression Norm"
+section verse
+l1 000000..001000 "First"
+expr l1 @impact +drop +rise

@@ -1,0 +1,8 @@
+lrsync v1
+meta words "3"
+section verse
+l1 000000..001000 "one two three"
+slices l1.2 "t" "wo"
+sync l1 1:000000..000700 2.1:000100..000200 2.2:000200..000300 3:000700..001000
+expr l1.2 +adlib(.50) ~above
+stage detail l1.2.1 l1.2.1..l1.2.2

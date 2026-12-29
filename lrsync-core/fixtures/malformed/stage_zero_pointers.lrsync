@@ -1,0 +1,5 @@
+lrsync v1
+meta words "3"
+section verse
+l1 000000..001000 "one two three"
+stage group

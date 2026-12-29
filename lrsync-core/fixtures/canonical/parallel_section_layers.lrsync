@@ -1,0 +1,12 @@
+lrsync v1
+meta words "8"
+section verse
+l1 000000..001000 "one two three"
+l2 001000..002000 "four five"
+section chorus
+l3 002000..003000 "six seven eight"
+sync l1 1:000000..000300 2:000300..000600 3:000600..001000
+sync l2 1:001000..001500 2:001500..002000
+sync l3 1:002200..002700 2:002000..002300 3:002700..003000
+expr verse +backing
+expr l3.2 +adlib

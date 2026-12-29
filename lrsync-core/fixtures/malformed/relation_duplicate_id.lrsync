@@ -1,0 +1,7 @@
+lrsync v1
+section verse
+l1 000000..001000 "One"
+l2 001000..002000 "Two"
+l3 002000..003000 "Three"
+rel rhyme hook-a l1 l2
+rel rhyme hook-a l2 l3

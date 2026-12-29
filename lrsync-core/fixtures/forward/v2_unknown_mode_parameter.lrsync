@@ -1,0 +1,4 @@
+lrsync v2
+section verse
+l1 000000..001000 "a"
+expr l1 +future(choice)

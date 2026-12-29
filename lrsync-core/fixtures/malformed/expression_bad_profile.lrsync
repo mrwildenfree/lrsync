@@ -1,0 +1,5 @@
+lrsync v1
+meta title "Bad Expression Profile"
+section verse
+l1 000000..001000 "Line"
+expr l1 @unknown +accent

@@ -1,0 +1,4 @@
+lrsync v1
+section verse
+l1 000500..001000 "one two"
+l2 000000..000500 "three"

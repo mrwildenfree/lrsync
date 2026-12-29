@@ -1,0 +1,4 @@
+lrsync v1
+section verse
+l1 000000..001000 "forever"
+x-a l1.1.0 "p"
